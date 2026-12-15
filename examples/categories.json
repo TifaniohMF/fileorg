@@ -1,0 +1,6 @@
+{
+  "Factures": [".pdf"],
+  "Photos": [".jpg", ".jpeg", ".png", ".heic"],
+  "Cours": [".tex", ".ipynb", ".md"],
+  "Tableurs": [".xlsx", ".csv"]
+}

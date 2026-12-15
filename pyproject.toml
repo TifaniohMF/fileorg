@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fileorg"
+dynamic = ["version"]
+description = "Ranger, dédoublonner et renommer ses fichiers en toute sécurité (aperçu par défaut, annulation incluse)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "<Votre nom>" }]
+keywords = ["files", "organizer", "duplicates", "rename", "cli"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Environment :: Console",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+fileorg = "fileorg.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "fileorg.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
