@@ -12,7 +12,7 @@ Ton dossier Téléchargements est un chantier ? `fileorg` le trie en une command
 ## Installation
 
 ```bash
-git clone https://github.com/<ton-compte>/fileorg.git
+git clone https://github.com/TifaniohMF/fileorg.git
 cd fileorg
 pip install .
 ```

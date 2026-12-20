@@ -9,7 +9,7 @@ description = "Ranger, dédoublonner et renommer ses fichiers en toute sécurit�
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
-authors = [{ name = "<Votre nom>" }]
+authors = [{ name = "Tifanioh Randrianoelina" }]
 keywords = ["files", "organizer", "duplicates", "rename", "cli"]
 classifiers = [
     "Programming Language :: Python :: 3",
